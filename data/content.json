@@ -438,6 +438,18 @@
   ],
   "banners": [
     {
+      "id": "banner-mx3t341bmj3",
+      "kind": "campaign",
+      "placement": "both",
+      "enabled": true,
+      "title": "قرآن نئون",
+      "text": "قرآنی برای زمزمه و حفظ قرآن کریم",
+      "alt": "ورود به صفحه قرآن نئون",
+      "href": "https://pourimoto.github.io/quranapp_neon/",
+      "startsAt": "2026-12-01",
+      "endsAt": "2028-01-01"
+    },
+    {
       "id": "banner-father-day",
       "kind": "campaign",
       "placement": "both",
