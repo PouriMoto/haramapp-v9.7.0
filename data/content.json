@@ -11,7 +11,7 @@
   "categories": [
     {
       "id": "father-day",
-      "title": "روز پدر - ولادت حضرت علی (ع)"
+      "title": "روز پدر"
     },
     {
       "id": "mother-day",
@@ -47,16 +47,16 @@
   "occasions": [
     {
       "id": "father-day",
-      "title": "روز پدر - ولادت حضرت علی (ع)",
+      "title": "روز پدر",
       "enabled": true,
-      "text": "پدر بار عالم را به دوش می کشد : کلیک کنید",
+      "text": "مفاهیم مرتبط روز پدر : لمس کنید 👴",
       "category": "father-day",
-      "ranges": [
-        {
-          "from": "2026-12-20",
-          "to": "2026-12-22"
-        }
-      ]
+      "hijri": {
+        "fromDay": 10,
+        "fromMonth": 7,
+        "toDay": 13,
+        "toMonth": 7
+      }
     },
     {
       "id": "mother-day",
@@ -395,20 +395,20 @@
       ]
     },
     {
-      "title": "روز مادر",
-      "aparat": "krh2a91",
-      "categories": [
-        "mother-day"
-      ],
-      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ooummARaUQ5_ra0-xBLcEHoZhFpJWdk9WOE4yvxT3w&s=10"
-    },
-    {
       "title": "وقتی که نه زمین بود و نه زمان - ولادت حضرت زهرا (س)",
       "aparat": "mko0jb0",
       "categories": [
         "mother-day"
       ],
       "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwzqHAUW1Yxy3AMzRfgVwdpYGn7D7AXwyoyD3HRMiFrw&s=10"
+    },
+    {
+      "title": "روز مادر - کلیپ تماس با مادران کل دنیا",
+      "aparat": "krh2a91",
+      "categories": [
+        "mother-day"
+      ],
+      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ooummARaUQ5_ra0-xBLcEHoZhFpJWdk9WOE4yvxT3w&s=10"
     },
     {
       "title": "معجزه امام رضا صابر خراسانی",
@@ -449,7 +449,7 @@
       "startsAt": "2026-11-01",
       "endsAt": "2028-03-01",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQinUpAxZHlAaQEQpGy5xpzCi16YheaEnEdwIjgdKs7lVGIb8KO3tdbNj2-&s=10",
-      "sponsor": "برای ورود به اپ لمس کنید 🤲"
+      "sponsor": "اپ قرآن نئون؛ برای ورود به صفحه قرآن لمس کنید 🤲"
     },
     {
       "id": "banner-father-day",
