@@ -182,6 +182,13 @@
   ],
   "prayers": [
     {
+      "id": "masjed-koofeh",
+      "title": "مناجات مسجد کوفه",
+      "categories": [
+        "ramadan"
+      ]
+    },
+    {
       "title": "زیارت عاشورا",
       "categories": [
         "muharram",
